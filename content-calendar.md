@@ -1,4 +1,6 @@
 # Content calendar
 | # | Topic | Type | Status |
 |---|-------|------|--------|
-| 001 | MCB keeps tripping: what to do | Safety tip | Image v6 drafted, awaiting owner OK. Not scheduled. |
+| 001 | MCB keeps tripping | Safety tip image | Published 14 Dec |
+| 002 | Wiring warning signs | Video (Thendral voice) | Published 15 Dec 19:00 IST |
+| 003 | Wet hands and switches | Safety tip image | Image built 16 Dec, awaiting OK |
