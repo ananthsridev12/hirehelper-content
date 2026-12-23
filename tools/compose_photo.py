@@ -9,11 +9,12 @@ badge=sys.argv[5] if len(sys.argv)>5 else "ok"
 K=2;S=1080*K
 N="/usr/share/fonts/truetype/noto/"
 TB=N+"NotoSansTamil-Bold.ttf";TR=N+"NotoSansTamil-Regular.ttf";LB=N+"NotoSans-Bold.ttf";LR=N+"NotoSans-Regular.ttf"
-img=Image.open(photo).convert("RGB").resize((S,S),Image.LANCZOS)
+img=Image.open(photo).convert("RGB")
+w,h=img.size;m=min(w,h);img=img.crop(((w-m)//2,(h-m)//2,(w-m)//2+m,(h-m)//2+m)).resize((S,S),Image.LANCZOS)  # centre-crop to square, no distortion
 a=np.asarray(img).astype(float)
-H=int(S*0.34); y0=S-H
+H=int(S*0.40); y0=S-H
 for i in range(H):
-    t=i/H; al=min(1,t*1.25)**1.4*0.88
+    t=i/H; al=min(1,t*1.5)**1.2*0.93
     a[y0+i]=a[y0+i]*(1-al)+np.array([14,24,44])*al
 img=Image.fromarray(a.astype("uint8"));d=ImageDraw.Draw(img)
 def runs(t,bold):
