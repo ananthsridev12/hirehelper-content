@@ -40,3 +40,6 @@ Photos are Pixabay stock (see `posts/Dxx-*/source.txt`), composed with `tools/co
 | D28 | 2027-01-22 | D28-power-cut | Photo + post.png ready; not yet scheduled in Buffer |
 | D29 | 2027-01-23 | D29-monthly-recap | Photo + post.png ready; not yet scheduled in Buffer |
 | D30 | 2027-01-24 | D30-question | Photo + post.png ready; not yet scheduled in Buffer |
+
+## Video 002 (low water pressure, ElevenLabs Thendral voice + Pixabay photos)
+`videos/002-low-pressure/video002-low-pressure.mp4` (1080x1920, ~50 s) built 25 Dec. Intended for Sat 2 Jan 2027 (D08) as reel (FB/IG, shouldShareToFeed true) + LinkedIn video; caption in `videos/002-low-pressure/caption-ta.md`. Not scheduled yet (Buffer limit of 10 posts). Voice cost about 500 ElevenLabs credits.

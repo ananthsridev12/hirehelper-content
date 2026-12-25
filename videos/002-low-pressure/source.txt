@@ -1,0 +1,7 @@
+Photos from Pixabay (Pixabay Content License), not AI-generated:
+p2: https://pixabay.com/photos/bobbin-key-source-water-keys-iron-4536224/ (user enokenoc, id 4536224)
+p4: https://pixabay.com/photos/tap-water-pipes-closed-water-pipe-4961227/ (user Alexei_other, id 4961227)
+p1: see posts/D07-dripping-tap/source.txt
+p3: see posts/D08-low-pressure/source.txt
+p5: see posts/D10-sink-leak/source.txt
+Voice: ElevenLabs Thendral (ZlBDYHEGOiRFvRY6BAQW), model eleven_v3, AI-generated voice.
